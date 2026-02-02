@@ -1,0 +1,9 @@
+site_name: fastapi-agent-service
+nav:
+  - Home: index.md
+
+theme:
+  name: material
+
+plugins:
+  - techdocs-core
