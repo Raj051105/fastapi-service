@@ -2,6 +2,14 @@
 
 A simple fastapi service that can easily be extended upon, to add agentic functionalities
 
+## Development & DORA Metrics
+
+We use a structured workflow to support DORA metrics tracking.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for details on:
+*   Standard branching strategy (Main, Staging, Feature branches).
+*   CI/CD pipelines for testing and deployment simulation.
+*   How to trigger releases.
+
 ## How to run
 
 ### Locally
