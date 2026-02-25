@@ -6,6 +6,3 @@ router = APIRouter()
 async def health():
     return {"status": "healthy"}
 
-@router.get("/hello")
-async def hello_world():
-    return {"message": "Hello from fastapi-agent-service!"}
