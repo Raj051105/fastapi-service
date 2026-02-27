@@ -9,7 +9,3 @@ async def health():
 @router.get("/hello", tags=["hello"])
 async def hello():
     return {"message": "Hello World"}
-
-@router.get("/num", tags=["num"])
-async def hello():
-    return {"message": "123"}
