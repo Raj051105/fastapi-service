@@ -9,7 +9,7 @@ metadata:
 spec:
   type: service
   lifecycle: experimental
-  owner: user:default/frank.tiernan
+  owner: user:raj051105
   system: system:default/ecommerce-platform
   providesApis:
     - fastapi-agent-service-api
